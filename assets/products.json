@@ -1,0 +1,68 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Essence Mascara Lash Princess",
+      "tagline": "Hacim veren maskara",
+      "description": "Kirpiklere hacim ve uzunluk kazandıran, uzun süre kalıcı maskara.",
+      "price": 9.99,
+      "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+    },
+    {
+      "id": 6,
+      "title": "Calvin Klein CK One",
+      "tagline": "Unisex parfüm",
+      "description": "Ferah ve temiz kokusuyla günlük kullanıma uygun klasik parfüm.",
+      "price": 49.99,
+      "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"
+    },
+    {
+      "id": 7,
+      "title": "Chanel Coco Noir",
+      "tagline": "Akşam kokusu",
+      "description": "Greyfurt, gül ve sandal ağacı notaları taşıyan şık bir parfüm.",
+      "price": 129.99,
+      "image": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp"
+    },
+    {
+      "id": 8,
+      "title": "Dior J'adore",
+      "tagline": "Çiçeksi parfüm",
+      "description": "Ylang-ylang, gül ve yasemin karışımı zarif bir koku.",
+      "price": 89.99,
+      "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp"
+    },
+    {
+      "id": 13,
+      "title": "Kiraz Ağacı Komodin",
+      "tagline": "Yatak odası",
+      "description": "Saklama alanı sunan, şık bir Afrika kirazı komodin.",
+      "price": 299.99,
+      "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp"
+    },
+    {
+      "id": 14,
+      "title": "Saarinen Konferans Koltuğu",
+      "tagline": "Ergonomik koltuk",
+      "description": "Ofis ve toplantı odaları için zamansız tasarımlı koltuk.",
+      "price": 499.99,
+      "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp"
+    },
+    {
+      "id": 27,
+      "title": "Kavanoz Bal",
+      "tagline": "Doğal bal",
+      "description": "İçecekleri tatlandırmak veya yiyeceklere eklemek için saf bal.",
+      "price": 6.99,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp"
+    },
+    {
+      "id": 30,
+      "title": "Kivi",
+      "tagline": "Taze meyve",
+      "description": "Atıştırmalık olarak veya tariflerde kullanılabilen besleyici kivi.",
+      "price": 2.49,
+      "image": "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp"
+    }
+  ]
+}
